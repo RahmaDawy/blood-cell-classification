@@ -185,5 +185,5 @@ Full reference list is included in the notebook.
 
 ## Author
 
-**Rahma Dawy** — AI & Data Science, Egypt-Japan University of Science & Technology
+**Rahma Dawy & Lama Ramy** — AI & Data Science, Egypt-Japan University of Science & Technology
 [GitHub](https://github.com/RahmaDawy) · [LinkedIn](https://linkedin.com/in/rahmadawy)
